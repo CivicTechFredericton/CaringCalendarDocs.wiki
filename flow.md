@@ -18,7 +18,7 @@ Pull requests in github offer the opportunity to create discussions about the re
 
 Release candidates should be prepared and tested completely in the development branch and only when it is ready for release will a pull request be opened for master.  During the phase of preparing for release, pull requests to the development branch should be restricted to only bug fixes so that no new untested code is introduced.
 
-GitHub Administration
+# GitHub Administration
 
 There should always be three organization administrators for Civic Tech Fredericton and two repository admins for each repository. Repository admins should be project leaders or senior developers that can take responsibility for merges and releases.
 
