@@ -4,7 +4,7 @@ When starting work on a new feature or story, create a new branch off of develop
 
 Our Flow will therefore will have an extra branch compared with the normal GitHub Flow.
 
-
+[[gitflow.png]]
 
 Members of the Civic Tech Fredericton organization and teams will contribute to projects using the Shared Repository model. In this project model all branching and pull requests are made in the original repository.  Contributors from outside the CivicTechFredericton organization will use the Fork+Pull project model. In the Fork + Pull model developers will create a fork of our repository and manage their own development process. Once they have completed feature development they can open a pull request with the original repository and a Civic Tech Fredericton member can review and merge it.
 
