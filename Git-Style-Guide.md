@@ -71,15 +71,27 @@ With regards to commit messages please follow the 7 golden rules for committing:
 1. Wrap the body at 72 characters
 1. Use the body to explain what and why vs. how
 
+If you want to reference an issue, please add it to the end of your commit. 
+
+However, sometimes there are times when a commit does not require both a subject and body. If the change is simple and you can convey what you did in a single line then you may do so.
+
+ex: `Fixed spelling mistake on registration form`
+
+However, for full length commits, i.e. those that follow the rules, it is best to use a text editor to write your commits, `-m` from the command line can be a pain. We will leave the choice of editor up to you, however, if you are new to git or you are unfamiliar with Vi/Vim we recommend that you do not use either editor.     
 
 With regards to committing without leaving a message, we cannot stop you from doing this and we understand that CivcTech Fredericton is not like a regular programming job. If you commit without leaving a message please see the following example and try to adapt it to your situation:
 
 Charlie is working on a new feature and believes he can get it done in 2 hours. He tends to commit often as a means of saving his work and does not leave appropriate commit messages if any. For clarity, he has chosen to leave 3 commit messages that follow the rules. One at the beginning after he has created the feature branch and is about to begin work, a second commit message halfway through his coding session and a final commit message when he has completed the feature or the 2 hours he has set aside have expired whichever comes first.         
 
+
+
 ***
 
 # Branch Model
 
+We use a branching model similar to Atlassian's Gitflow Workflow (note we do not use the Gitflow Workflow wrappers, it is untested with our repositories). Master is our production branch, release_dev is our development branch. Additional dedicated branches will be added as needed. When cloning the project for the first time release_dev will be your default branch. From there branch off and create your desired branch.   
+
+picture coming soon
 ***
 
 # WHAT NOT TO DO
@@ -102,7 +114,7 @@ With regards to commits do not commit with messages such as
 
 # Other Rules & Important Info:
 
-master is off-limits.
+Master is off-limits! We have locked down access. If you need to access it you must ask <insert names here> they are the only ones who can grant access to that branch.
 
 We require public-private ssh keys. If you do not know how to create one see this tutorial 
 If you do not feel comfortable using the terminal you can use the following, which have been tested and verified to work:
@@ -110,7 +122,7 @@ Git Extensions
 Git within Jet Brains Web Storm IDE
 Git within Jet Brains PyCharm IDE (Full and Community editions)
 
-The following GUI client(s) offer limited usage with our repository
+The following GUI client(s) offer limited usage with our repositories
 GitKraken   
 
 When cloning the repository the default branch has been set to release_dev.   
@@ -122,7 +134,54 @@ Create a new branch for every new feature. Each new branch should branch off of 
 ***
 
 # Tutorial Command Line:
-Coming Soon
+Work In Progress
+This tutorial is from the perspective of a first time user. Screenshots of every step of this tutorial will be made available at a later date. 
+
+**From the beginning**
+
+cloning
+`git clone <some repository name>.git`
+
+creating a local branch (branched from release_dev)
+`git checkout -b <name of your local branch>`
+
+adding files
+`git add .`
+
+check status
+`git status`
+
+commit
+`git commit -m "Your commit msg goes here <Remember to follow the commit guide>"`
+
+push
+`git push` 
+
+**resolving error**
+
+create a new remote branch
+
+tracking
+
+creating a new local branch
+`git checkout -b <name of your local branch>`
+
+switching between local branches
+`git branch <name of branch>`
+
+listing all branches
+`git branch`
+
+listing only remote branches
+`git branch -r`
+
+listing only local branches
+`git branch -l`
+
+pulling
+
+
+
 
 ***
 
