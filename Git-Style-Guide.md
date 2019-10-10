@@ -27,7 +27,7 @@ WIP branches are used only under the following situations:
 1. A feature will be worked on by multiple people
 1. A feature originates from user feedback or discussion from CivicTech Fredericton members during a meeting.
      
-If you are unsure what type of branch you need to create/use contact Charles O'Brien, Rory Bray, Dan Nelson or Howard Powell.   
+If you are unsure what type of branch you need to create/use contact Charles O'Brien.
 
 ***  
 
@@ -117,11 +117,12 @@ Create a new branch for every new feature. Each new branch should branch off of 
 ***
 
 # Tutorial Command Line:
+Coming Soon
 
 ***
 
 # Tutorial GUI:
-
+???
 ***
 
 # Resources
