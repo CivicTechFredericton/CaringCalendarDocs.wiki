@@ -127,6 +127,7 @@ Coming Soon
 
 # Resources
 
+
 Pro Git by Scott Chacon and Ben Straub 
 https://git-scm.com/book/en/v2 
 
