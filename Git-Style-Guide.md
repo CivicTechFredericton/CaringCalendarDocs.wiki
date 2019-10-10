@@ -27,8 +27,8 @@ WIP branches are used only under the following situations:
 1. A feature will be worked on by multiple people
 1. A feature originates from user feedback or discussion from CivicTech Fredericton members during a meeting.
      
-If you are unsure what type of branch you need to create/use contact Charles O'Brien.
-
+If you are unsure what type of branch you need to create/use contact Charles O'Brien (Once this guide has been finished refer to it).
+ 
 ***  
 
 
@@ -54,7 +54,7 @@ Example
 ***
 # Local Branch Conventions
 
-Up to you.
+Up to you, however, to avoid problems we recommend that your local branch has the same name as your remote branch. See git command-line tutorial for further explanation.    
 ***
 # Commits
 
