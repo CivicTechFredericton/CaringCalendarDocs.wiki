@@ -77,6 +77,11 @@ With regards to committing without leaving a message, we cannot stop you from do
 Charlie is working on a new feature and believes he can get it done in 2 hours. He tends to commit often as a means of saving his work and does not leave appropriate commit messages if any. For clarity, he has chosen to leave 3 commit messages that follow the rules. One at the beginning after he has created the feature branch and is about to begin work, a second commit message halfway through his coding session and a final commit message when he has completed the feature or the 2 hours he has set aside have expired whichever comes first.         
 
 ***
+
+# Branch Model
+
+***
+
 # WHAT NOT TO DO
 
 
