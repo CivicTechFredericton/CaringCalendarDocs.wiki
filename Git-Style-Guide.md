@@ -135,15 +135,19 @@ Create a new branch for every new feature. Each new branch should branch off of 
 
 # Tutorial Command Line:
 Work In Progress
-This tutorial is from the perspective of a first time user. Screenshots of every step of this tutorial will be made available at a later date. 
+This tutorial is from the perspective of a first time user-written by someone who has decided to take a long and careful approach in order to avoid mistakes. You may do things differently, however, . Generic examples, as well as ones that use the Caring Calander UI repository (CCUI), will be used. Screenshots of every step of this tutorial will be made available at a later date. 
 
 **From the beginning**
 
 cloning
 `git clone <some repository name>.git`
 
+CCUI `git clone git@github.com:CivicTechFredericton/caring-fredericton-ui.git`
+
 creating a local branch (branched from release_dev)
 `git checkout -b <name of your local branch>`
+
+CCUI `git checkout -b FEAT-Charles-OBrien-faq-page`
 
 adding files
 `git add .`
@@ -158,10 +162,14 @@ push
 `git push` 
 
 **resolving error**
+You will get an error stating that your current (local) branch has no upstream branch. To rectify this use the command
+`git push --set-upstream origin<your-local-branch-name>`
+CCUI `git push --set-upstream origin FEAT-Charles-OBrien-faq-page` 
 
 create a new remote branch
 
 tracking
+
 
 creating a new local branch
 `git checkout -b <name of your local branch>`
