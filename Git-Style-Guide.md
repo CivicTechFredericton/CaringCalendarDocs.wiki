@@ -135,7 +135,7 @@ Create a new branch for every new feature. Each new branch should branch off of 
 
 # Tutorial Command Line:
 Work In Progress
-This tutorial is from the perspective of a first time user-written by someone who has decided to take a long and careful approach in order to avoid mistakes. You may do things differently, however, . Generic examples, as well as ones that use the Caring Calander UI repository (CCUI), will be used. Screenshots of every step of this tutorial will be made available at a later date. 
+This tutorial is from the perspective of a first time user, written by someone who has decided to take a long and careful approach in order to avoid mistakes. If you follow this tutorial you will have some errors, this was done intentionally and solutions/workarounds to these errors will be provided. You may do things differently, however, . Generic examples, as well as ones that use the Caring Calander UI repository (CCUI, https://github.com/CivicTechFredericton/caring-fredericton-ui), will be used. Screenshots of every step of this tutorial will be made available at a later date. 
 
 **From the beginning**
 
