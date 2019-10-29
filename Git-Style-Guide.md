@@ -142,12 +142,14 @@ This tutorial is from the perspective of a first time user, written by someone w
 cloning
 `git clone <some repository name>.git`
 
-CCUI `git clone git@github.com:CivicTechFredericton/caring-fredericton-ui.git`
+CCUI 
+`git clone git@github.com:CivicTechFredericton/caring-fredericton-ui.git`
 
 creating a local branch (branched from release_dev)
 `git checkout -b <name of your local branch>`
 
-CCUI `git checkout -b FEAT-Charles-OBrien-faq-page`
+CCUI 
+`git checkout -b FEAT-Charles-OBrien-faq-page`
 
 adding files
 `git add .`
@@ -187,7 +189,7 @@ listing only local branches
 `git branch -l`
 
 pulling
-
+`git pull`
 
 
 
