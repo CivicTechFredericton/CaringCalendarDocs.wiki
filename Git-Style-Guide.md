@@ -91,7 +91,6 @@ Charlie is working on a new feature and believes he can get it done in 2 hours. 
 
 We use a branching model similar to Atlassian's Gitflow Workflow (note we do not use the Gitflow Workflow wrappers, it is untested with our repositories). Master is our production branch, release_dev is our development branch. Additional dedicated branches will be added as needed. When cloning the project for the first time release_dev will be your default branch. From there branch off and create your desired branch.   
 
-picture coming soon
 ![](https://raw.githubusercontent.com/wiki/CivicTechFredericton/CaringCalendarDocs/gitflow.png)
 ***
 
@@ -191,6 +190,7 @@ pulling
 
 
 Generating public-private ssh keys.
+see this video https://www.youtube.com/watch?v=WgZIv5HI44o
 
 ***
 
