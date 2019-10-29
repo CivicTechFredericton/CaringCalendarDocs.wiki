@@ -92,6 +92,7 @@ Charlie is working on a new feature and believes he can get it done in 2 hours. 
 We use a branching model similar to Atlassian's Gitflow Workflow (note we do not use the Gitflow Workflow wrappers, it is untested with our repositories). Master is our production branch, release_dev is our development branch. Additional dedicated branches will be added as needed. When cloning the project for the first time release_dev will be your default branch. From there branch off and create your desired branch.   
 
 picture coming soon
+![](https://raw.githubusercontent.com/wiki/CivicTechFredericton/CaringCalendarDocs/gitflow.png)
 ***
 
 # WHAT NOT TO DO
@@ -116,7 +117,7 @@ With regards to commits do not commit with messages such as
 
 Master is off-limits! We have locked down access. If you need to access it you must ask <insert names here> they are the only ones who can grant access to that branch.
 
-We require public-private ssh keys. If you do not know how to create one see this tutorial 
+We require public-private ssh keys. If you do not know how to create one see the tutorial below. 
 If you do not feel comfortable using the terminal you can use the following, which have been tested and verified to work:
 Git Extensions
 Git within Jet Brains Web Storm IDE
@@ -134,8 +135,8 @@ Create a new branch for every new feature. Each new branch should branch off of 
 ***
 
 # Tutorial Command Line:
-Work In Progress
-This tutorial is from the perspective of a first time user, written by someone who has decided to take a long and careful approach in order to avoid mistakes. If you follow this tutorial you will have some errors, this was done intentionally and solutions/workarounds to these errors will be provided. You may do things differently, however, . Generic examples, as well as ones that use the Caring Calander UI repository (CCUI, https://github.com/CivicTechFredericton/caring-fredericton-ui), will be used. Screenshots of every step of this tutorial will be made available at a later date. 
+
+This tutorial is from the perspective of a first time user, written by someone who has decided to take a long and careful approach in order to avoid mistakes. If you follow this tutorial you will have some errors, this was done intentionally and solutions/workarounds to these errors will be provided. Generic examples, as well as ones that use the Caring Calander UI repository (CCUI, https://github.com/CivicTechFredericton/caring-fredericton-ui), will be used. Screenshots of every step of this tutorial will be made available at a later date. 
 
 **From the beginning**
 
@@ -189,6 +190,7 @@ pulling
 `git pull`
 
 
+Generating public-private ssh keys.
 
 ***
 
