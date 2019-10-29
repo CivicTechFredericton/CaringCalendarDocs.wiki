@@ -166,11 +166,8 @@ push
 **resolving error**
 You will get an error stating that your current (local) branch has no upstream branch. To rectify this use the command
 `git push --set-upstream origin<your-local-branch-name>`
-CCUI `git push --set-upstream origin FEAT-Charles-OBrien-faq-page` 
-
-create a new remote branch
-
-tracking
+CCUI 
+`git push --set-upstream origin FEAT-Charles-OBrien-faq-page` 
 
 
 creating a new local branch
